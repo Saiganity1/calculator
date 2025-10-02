@@ -1,0 +1,109 @@
+body, .main-bg {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f2f3f5;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.calc-title {
+  text-align: center;
+  font-weight: bold;
+  font-size: 2rem;
+  margin-top: 60px;
+  margin-bottom: 30px;
+  color: #111;
+}
+
+.calc-container {
+  background: #2b5c56;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px #0002;
+  width: 370px;
+  margin: 0 auto;
+  padding: 32px 24px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.calc-display {
+  width: 100%;
+  background: #15b7ae;
+  border-radius: 8px;
+  font-size: 2rem;
+  color: #222;
+  text-align: right;
+  padding: 16px 18px 16px 8px;
+  margin-bottom: 22px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.calc-buttons {
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+.calc-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  justify-content: center;
+}
+
+.calc-btn {
+  flex: 1;
+  height: 44px;
+  font-size: 1.25rem;
+  background: #7c8f8c;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  transition: background 0.2s;
+  font-weight: 500;
+}
+
+.calc-btn:hover {
+  background: #6e7f7b;
+}
+
+.btn-red {
+  background: #ef4b4b;
+}
+
+.btn-red:hover {
+  background: #d13f3f;
+}
+
+.btn-blue {
+  background: #6bb3f7;
+  color: #fff;
+}
+.btn-blue:hover {
+  background: #3b90e3;
+}
+
+.btn-green {
+  background: #4ebc68;
+  color: #fff;
+}
+.btn-green:hover {
+  background: #38964e;
+}
+
+.surname-btn {
+  width: 100%;
+  margin-top: 14px;
+  height: 44px;
+  font-size: 1.15rem;
+  font-weight: bold;
+  background: #5b7f77;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  transition: background 0.2s;
+  letter-spacing: 1px;
+}
+
+.surname-btn:hover {
+  background: #46655f;
+}
